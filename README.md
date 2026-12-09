@@ -55,4 +55,4 @@ Then visit **http://localhost:3000**.
 
 ## 📬 Connect
 
-[GitHub](https://github.com/Ashiq-D) · [LinkedIn](https://linkedin.com/in/ashiq-bin-hamid) · [Email](mailto:ashiqbinhamid@gmail.com)
+[GitHub](https://github.com/Ashiq-D) · [LinkedIn](https://www.linkedin.com/in/ashiqbinhamid/) · [Email](mailto:ashiqbinhamid@gmail.com)
